@@ -11,7 +11,7 @@ const client = mqtt.connect(url, {
 
 client.on('connect', () => {
   console.log('[PUB] Connected:', url);
-
+//fjgfjgfhkgfkfghkgfhk
   // 模拟设备上报温度
   setInterval(() => {
     const data = {
