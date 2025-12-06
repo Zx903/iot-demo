@@ -1,0 +1,15 @@
+{
+  "name": "iot-demo",
+  "version": "1.0.0",
+  "description": "MQTT Pub/Sub 基础项目（适配 IoT 设备数据传输）",
+  "type": "commonjs", 
+  "main": "publisher.js",
+  "scripts": {
+    "pub": "node publisher.js",
+    "sub": "node subscriber.js"
+  },
+  "dependencies": {
+    "mqtt": "^5.3.0",
+    "dotenv": "^16.3.1"
+  }
+}
